@@ -1,0 +1,40 @@
+<div class="container">
+  <h1>Blog</h1>
+
+  <div class="contenido">
+    <div class="formulario">
+      <h2>Nueva publicación</h2>
+
+      <input type="text" placeholder="Título" [(ngModel)]="nuevaNoticia.titulo" name="titulo" />
+
+      <input type="text" placeholder="URL Imagen" [(ngModel)]="nuevaNoticia.imagen" name="imagen" />
+
+      <textarea
+        placeholder="Texto de la noticia"
+        [(ngModel)]="nuevaNoticia.texto"
+        name="texto"
+      ></textarea>
+
+      <input type="date" [(ngModel)]="nuevaNoticia.fecha" name="fecha" />
+
+      <button (click)="agregarNoticia()">Publicar</button>
+
+      @if (error) {
+        <p class="error">{{ error }}</p>
+      }
+    </div>
+
+    <div class="listado">
+      <h2>Noticias</h2>
+
+      @for (noticia of noticias; track noticia.titulo) {
+        <div class="card">
+          <h3>{{ noticia.titulo }}</h3>
+          <img [src]="noticia.imagen" alt="Imagen noticia" />
+          <p>{{ noticia.texto }}</p>
+          <span class="fecha"> Publicado el: {{ noticia.fecha }} </span>
+        </div>
+      }
+    </div>
+  </div>
+</div>

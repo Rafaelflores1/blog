@@ -1,0 +1,67 @@
+.container {
+  width: 90%;
+  margin: auto;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: rgb(226, 226, 226);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.contenido {
+  display: flex;
+  gap: 40px;
+}
+
+.formulario {
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, textarea {
+  padding: 8px;
+  font-size: 14px;
+}
+
+button {
+  padding: 10px;
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #125aa0;
+}
+
+.error {
+  color: red;
+  font-weight: bold;
+}
+
+.listado {
+  width: 60%;
+}
+
+.card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  margin: 10px 0;
+}
+
+.fecha {
+  font-size: 12px;
+  color: gray;
+}
